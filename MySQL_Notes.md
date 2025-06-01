@@ -161,7 +161,7 @@ DELETE FROM <table_name> WHERE <column_name> = <value>;
 
 Combing Rows
 
-###1. `INNER JOIN`
+### 1. `INNER JOIN`
 
 Syntax:
 Two Tables:
@@ -185,7 +185,7 @@ INNER JOIN projects ON <table2.colY> = <table3.colY>;
 The second `INNER JOIN` will use the reuslt of the first`INNER JOIN` operation to give an output of the three combined columns as seen in the `SELECT` Statement
 
 
-###2. Ordering
+### 2. Ordering
 
 Syntax:
 ```bash
@@ -212,21 +212,21 @@ SELECT * FROM <table_name> ORDER BY <col1> * <col2> DESC;
 ```
 
 ## AND/OR/NOT
-###1. AND:
+### 1. AND:
 ```bash
 SELECT column1, column2, ...
 FROM table_name
 WHERE condition1 AND condition2 AND condition3 ...; 
 ```
 
-###2. OR:
+### 2. OR:
 ```bash
 SELECT column1, column2, ...
 FROM table_name
 WHERE condition1 OR condition2 OR condition3 ...; 
 ```
 
-###3. NOT:
+### 3. NOT:
 ```bash
 SELECT column1, column2, ...
 FROM table_name
@@ -245,7 +245,7 @@ SELECT AVG(<col_name>) FROM <table_name>;
 SELECT COUNT(<col_name>) FROM <table_name>;
 ```
 
-###1. SUM()
+### 1. SUM()
 This will add up the values in every row in this column
 
 Syntax:
@@ -259,7 +259,7 @@ Example:
 SELECT SUM(Price) AS <output_col_name> FROM Company;
 ```
 
-###2. AVG()
+### 2. AVG()
 
 Syntax:
 ```bash
@@ -273,7 +273,7 @@ SELECT AVG(Price) AS <output_col_name> FROM Company
 WHERE condition;
 ```
 
-###3. COUNT()
+### 3. COUNT()
 This counts the number of rows for this column
 Syntax:
 ```bash
@@ -288,7 +288,7 @@ SELECT Sum(Price) AS Price
 FROM Company;
 ```
 
-###4. MAX()
+### 4. MAX()
 The MAX() function returns the largest value of the selected column.
 
 Syntax:
@@ -303,7 +303,7 @@ SELECT MAX(height)
 FROM Students;
 ```
 
-###5. MIN()
+### 5. MIN()
 The MIN() function returns the smallest value of the selected column.
 
 Syntax:
