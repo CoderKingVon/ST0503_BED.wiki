@@ -21,9 +21,9 @@ CREATE TABLE User
 All the operations follow this process:
 ```bash
 User use a HTTP Method 
--> Express Router to match path and refer it to a Controller 
--> Controller (Code Logic) 
--> Model (Query SQL for data)
+-> Express Router to match path and refer it to a Controller function 
+-> Controller (Code Logic) and refer it to a Model function
+-> Model (Query SQL for data) using statements
 ```
 
 Example:
