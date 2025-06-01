@@ -30,7 +30,7 @@ project-root/
 ## ii. CRUD
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
-## Template
+## iii. Template
 ***
 
 Here, it describes the template required to make a working express.js with MySQL database. Required before making your own code.
@@ -134,7 +134,7 @@ pool.query(CHECK_DB_SQL, (error, results) => {
 ```
 
 
-## Example
+## iv. Doing CRUD
 ***
 Here, this is where your own code will be inserted. For better understanding, we have made an example below.
 Given an initTables.js file with the follow data:
