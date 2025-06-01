@@ -46,7 +46,18 @@ module.exports.getUserById = (req, res, next) => {
 ```
 ### 1. Create
 
-For instance, you want to create a new user. Example Code:
+For instance, you want to create a new user. But first, we expect a body that comes with the request:
+
+* Request Body
+E.g. 
+```bash
+{
+  username: "Kitty",
+  email: "kitty@gmail.com",
+  password: "password123"
+}
+```
+Example Code:
 
 * 1. src/routes/userRoutes.js
 
