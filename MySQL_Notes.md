@@ -12,13 +12,13 @@ A reference guide for setting up a basic databse using MySQL
 - You can connect to SQL server using VScode extension or the standalone workbench
 
 
-# Creating a database
+## Creating a database
 
 ```bash
 Create DATABASE your_database_name;
 ```
 
-# Creating a table
+## Creating a table
 
 Syntax:
 ```bash
@@ -54,12 +54,12 @@ INT PRIMARY KEY AUTO_INCREMENT
 It makes it where the value of the column "id" will increase by 1 automatically
 whenever a new record/row is added.
 
-# Renaming a Table
+## Renaming a Table
 ```bash
 RENAME TABLE <old_name> TO <new_name>;
 ```
 
-# Inserting values to Table
+## Inserting values to Table
 
 Syntax:
 ```bash
@@ -75,7 +75,7 @@ INSERT INTO Player (name, level) VALUES
 ('Brock', 30);
 ```
 
-# Altering Table columns
+## Altering Table columns
 
 The main command/statement used will be to choose the table to alter:
 - [Run this command first before doing any of the below]
@@ -105,7 +105,7 @@ Dropping/Deleting:
 DROP COLUMN <column_name>;
 ```
 
-# Querying Data
+## Querying Data
 
 Showing Table:
 Syntax:
@@ -157,7 +157,7 @@ Syntax:
 DELETE FROM <table_name> WHERE <column_name> = <value>;
 ```
 
-# Combining Tables
+## Combining Tables
 
 Combing Rows
 
@@ -211,7 +211,7 @@ SELECT * FROM <table_name> ORDER BY <col> <RAND() | ASC | DESC>, <col> <RAND() |
 SELECT * FROM <table_name> ORDER BY <col1> * <col2> DESC;
 ```
 
-# AND/OR/NOT
+## AND/OR/NOT
 AND:
 ```bash
 SELECT column1, column2, ...
@@ -318,7 +318,7 @@ SELECT MIN(height)
 FROM Students;
 ```
 
-# Limit Queries
+## Limit Queries
 
 Sort by top 3
 
@@ -328,7 +328,7 @@ ORDER BY DESC
 LIMIT 3;
 ```
 
-# LIKE operator
+## LIKE operator
 
 This sees if "%<?>%", this will see a match string with ?.
 
@@ -340,7 +340,7 @@ SELECT * FROM User
 WHERE username LIKE "%<?>%";
 ```
 
-# HAVING 
+## HAVING 
 The `HAVING` clause was added to SQL because the `WHERE` keyword cannot be used with aggregate functions.
 
 Syntax:
@@ -373,7 +373,7 @@ WHERE EXISTS
 FROM Products 
 WHERE Products.SupplierID = Suppliers.supplierID AND Price < 20); 
 ```
-# TIME
+## TIME
 Useful for updating the timestamps of the data
 - `CURRENT_TIMESTAMP` is "YYYY-MM-DD HH-MM-SS" (string)
 - `CURRENT_TIME` is "HH-MM-SS" (string)
@@ -384,7 +384,7 @@ Syntax:
 UPDATE <table_name> 
 SET time = CURRENT_TIMESTAMP;
 ```
-# GROUP BY
+## GROUP BY
 
 The `GROUP BY` statement groups rows that have the same values into summary rows, like "find the number of customers in each country".
 
