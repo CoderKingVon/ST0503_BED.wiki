@@ -40,7 +40,7 @@ npm i mysql2 nodemon dotenv express
 
 ### .env
 
-``bash
+```bash
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=password
