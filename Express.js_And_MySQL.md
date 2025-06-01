@@ -1,4 +1,6 @@
 # Express.js Notes
+***
+
 
 ## Folder Structure
 Mainly focus on the `src/` subfolders and index.js at root.
@@ -29,6 +31,8 @@ project-root/
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
 ## Template
+***
+
 Here, it describes the template required to make a working express.js with MySQL database. Required before making your own code.
 
 ### 1. Required Packages:
