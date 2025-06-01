@@ -27,10 +27,16 @@ project-root/
 └── readme.md
 ```
 
+### Brief Explanation of some folders:
+routes -> To define path and pass the function associated with it from controller folder to the HTTP method
+controller -> Handles and passes data (JSON) and calls the function associated with it from model folder for database querying.
+model -> Communicate with database (MySQL) using queries/statements.
+
+
 ## ii. CRUD
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
-Inside routes folder, create a .js file:
+Inside routes folder, the .js file may contain:
 ```bash
 GET Method -> router.get("<url_path>", controlller.Function);
 PUT Method -> router.put("<url_path>", controlller.Function);
