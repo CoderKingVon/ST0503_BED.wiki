@@ -2,11 +2,17 @@
 ***
 # 📘 MySQL Basic Commands
 
-A reference guide for setting up a basic databse using MySQL
+A reference guide for setting up a basic database using MySQL and using basic commands/queries.
 
 ---
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
+* To be used in the `model` folder, has multiple .js files
+* Create -> ```bash INSERT INTO TABLE col1, col2 
+  VALUES col1 = something col2 = something```
+  
+* PUT -> ```bash UPDATE TABLE SET something = ? WHERE CONDITION```
+* DELETE -> ```bash DELETE FROM TABLE WHERE CONDITION```
 ## MySQL:
 ![Connection_to_DB](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/Connection_to_DB.png)
 - You can connect to SQL server using VScode extension or the standalone workbench
