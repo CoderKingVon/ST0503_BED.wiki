@@ -46,9 +46,19 @@ module.exports.getUserById = (req, res, next) => {
 ```
 ### 1. Create
 
-For instance, you want to create a user. Example Code:
+For instance, you want to create a new user. Example Code:
 
-* src/controllers/userController.js
+* 1. src/routes/userRoutes.js
+const express = require(`express`);
+const router = express.Router();
+
+const userController = require('../controllers/userController.js');
+
+router.post("/", userController.createNewUser);
+
+module.exports = router;
+
+* 2. src/controllers/userController.js
 
 ```bash
 module.exports.createNewUser = (req, res, next) => {
