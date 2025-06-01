@@ -5,10 +5,10 @@
 A reference guide for setting up a basic databse using MySQL
 
 ---
-![alt text](/Images/CRUD.png)
+![CRUD Digram]https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png
 
 ### MySQL:
-![alt text](/Images/Connection_to_DB.png)
+[![alt text](/Images/Connection_to_DB.png)](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/Connection_to_DB.png)
 - You can connect to SQL server using VScode extension or the standalone workbench
 
 
