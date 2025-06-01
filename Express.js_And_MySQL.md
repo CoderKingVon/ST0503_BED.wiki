@@ -44,7 +44,7 @@ module.exports.getUserById = (req, res, next) => {
   pool.query(SQLSTATeMENT, values, callback);
 }
 ```
-### E.g/ Create
+### E.g. Create
 
 For instance, you want to create a new user. But first, we expect a body that comes with the request:
 
@@ -60,7 +60,7 @@ E.g.
 Example Code:
 
 * 1. src/routes/userRoutes.js
-
+Hee, it handles the path for the respective method (i.e. POST) and refer it to a controller function (i.e userController.createNewUser)
 ```bash
 const express = require(`express`);
 const router = express.Router();
@@ -73,7 +73,7 @@ module.exports = router;
 ```
 
 * 2. src/controllers/userController.js
-
+Here, it validates and handles input, also calls the model function to query the database.
 ```bash
 module.exports.createNewUser = (req, res, next) => {
 
@@ -105,6 +105,7 @@ module.exports.createNewUser = (req, res, next) => {
 
 * 3. src/model/userModel.js
 
+Here, it uses a SQL statement to query from the database.
 ```bash
 module.exports.insertSingle = (data, callback) => {
 
