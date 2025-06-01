@@ -1,8 +1,6 @@
 # Fundamentals of Express.js
 ***
 Here, we will dive into how express.js works using the industry standard of MVC folder structure.
-
-# Template
 ***
 ## i. Folder Structure
 Mainly focus on the `src/` subfolders and index.js at root.
