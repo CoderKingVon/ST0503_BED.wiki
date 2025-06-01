@@ -353,7 +353,7 @@ GROUP BY <column_name(s)>
 HAVING <condition>
 ```
 
-# EXISTS
+## EXISTS
 
 Syntax:
 ```bash
