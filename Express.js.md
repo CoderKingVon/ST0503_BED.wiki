@@ -28,8 +28,8 @@ project-root/
 ## CRUD
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
-##Template
-Here, it describes the template required to make a working express.js with mysql database.
+## Template
+Here, it describes the template required to make a working express.js with mysql database. Required before making your own code.
 ### .env
 
 ``bash
