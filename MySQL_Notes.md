@@ -233,7 +233,7 @@ FROM table_name
 WHERE NOT condition; 
 ```
 
-# Basic Arithmetic
+## Basic Arithmetic
 
 ```bash
 SELECT SUM(<col_name>) FROM <table_name>;
