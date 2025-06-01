@@ -2,5 +2,5 @@
 
 ## 🗂️ Navigation
 
-1. Home: https://github.com/CoderKingVon/ST0503_BED/wiki
-1. MySQL Notes: https://github.com/CoderKingVon/ST0503_BED/wiki/
+1. Home: [HomePage](Home)
+1. MySQL Notes: [MySQL-Notes](MySQL-Notes)
