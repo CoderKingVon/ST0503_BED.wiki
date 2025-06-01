@@ -118,7 +118,9 @@ module.exports.insertSingle = (data, callback) => {
 }
 ```
 
-
+***
+NOTE
+***
 For the other operations such as READ, DELETE and PUT, adjust the code accordingly.
 
 Note that DELETE -> DELETE, PUT -> UPDATE, POST -> INSERT return a result that is not so useful to the user, we have to use middlwares, if you want it to return something else.
