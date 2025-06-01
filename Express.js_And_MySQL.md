@@ -44,7 +44,7 @@ module.exports.getUserById = (req, res, next) => {
   pool.query(SQLSTATeMENT, values, callback);
 }
 ```
-### 1. Create
+### E.g/ Create
 
 For instance, you want to create a new user. But first, we expect a body that comes with the request:
 
@@ -77,6 +77,7 @@ module.exports = router;
 ```bash
 module.exports.createNewUser = (req, res, next) => {
 
+    // Get from the body data
     const data = req.body;
 
     if (data.username == undefined || data.email == undefined 
@@ -93,6 +94,7 @@ module.exports.createNewUser = (req, res, next) => {
             console.error("Error: createNewUser ", error);
             res.status(500).json(error);
         } else {
+            // Prints out the query as if you run the SQL statement in the workbench in JSON
             res.status(201).json(results);
         }
     }
