@@ -119,7 +119,7 @@ module.exports.insertSingle = (data, callback) => {
 ```
 
 ***
-NOTE
+# NOTE
 ***
 For the other operations such as READ, DELETE and PUT, adjust the code accordingly.
 
