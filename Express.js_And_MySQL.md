@@ -139,7 +139,7 @@ pool.query(CHECK_DB_SQL, (error, results) => {
 Here, this is where your own code will be inserted. For better understanding, we have made an example below.
 Given an initTables.js file with the follow data:
 
-* For src/configs/initTable.js
+* For src/configs/initTables.js
 ```bash
 CREATE TABLE User
   id INT PRIMARY_KEY INCREMENT,
@@ -148,6 +148,13 @@ CREATE TABLE User
   location VARCHAR(100) NOT NULL
 ```
 
-
+All the operatins follow this process:
+```bash
+User use a HTTP Method -> Express Router to match path and refer it to a Controller -> Controller (Code Logic) -> Model (Query SQL for data)
+```
 ### 1. Create
+The process is as follows:
+```bash
+
+```
 For instance, you want to create a user.
