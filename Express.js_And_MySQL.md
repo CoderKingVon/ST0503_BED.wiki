@@ -18,9 +18,12 @@ CREATE TABLE User
   location VARCHAR(100) NOT NULL
 ```
 
-All the operatins follow this process:
+All the operations follow this process:
 ```bash
-User use a HTTP Method -> Express Router to match path and refer it to a Controller -> Controller (Code Logic) -> Model (Query SQL for data)
+User use a HTTP Method 
+-> Express Router to match path and refer it to a Controller 
+-> Controller (Code Logic) 
+-> Model (Query SQL for data)
 ```
 
 Example:
