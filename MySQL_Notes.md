@@ -98,7 +98,7 @@ ADD COLUMN <column_name> <data_type> <constraints>;
 
 Modifying (datatype or constraints):
 ```bash
-MODDIFY COLUMN <column_name> <new_data_type> <constraints>;
+MODIFY COLUMN <column_name> <new_data_type> <constraints>;
 ```
 
 Changing (name and datatype):
@@ -113,7 +113,7 @@ DROP COLUMN <column_name>;
 
 ## Querying Data
 
-Showing Table:
+### 1. Reading Tables:
 Syntax:
 ```bash
 SELECT * FROM <table_name>;
@@ -132,7 +132,7 @@ SELECT DISTINCT <column1, column2, ...>
 FROM <table_name>;
 ```
 
-Updating Data:
+### 2. Updating Data:
 Syntax:
 ```bash
 UPDATE <table_name> SET <column_name> = <value> WHERE <another_column> = <value>; 
@@ -157,7 +157,7 @@ UPDATE Player SET level = level / 5 WHERE name = 'Misty';
 
 This query will update the "level" column of the "Player" table for the record with the name 'Misty'. It will chnage the age for the row with 'Misty'
 
-Deleting Data:
+### 3. Deleting Data:
 Syntax:
 ```bash
 DELETE FROM <table_name> WHERE <column_name> = <value>;
