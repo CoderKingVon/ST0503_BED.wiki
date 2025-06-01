@@ -3,4 +3,4 @@
 ## 🗂️ Navigation
 
 1. Home: [HomePage](Home)
-1. MySQL Notes: [MySQL](MySQL-Notes)
+1. MySQL Notes: [[MySQL-Notes]]
