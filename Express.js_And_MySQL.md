@@ -45,8 +45,34 @@ module.exports.getUserById = (req, res, next) => {
 }
 ```
 ### 1. Create
-The process is as follows:
-```bash
 
+For instance, you want to create a user. Example Code:
+
+* src/controllers/userController.js
+
+```bash
+module.exports.createNewUser = (req, res, next) => {
+
+    const data = req.body;
+
+    if (data.username == undefined || data.email == undefined 
+        || data.password == undefined) {
+
+            res.status(400).json({
+                Message: "Error username/email/password is undefined!"
+            });
+        return;
+    }
+
+    const callback = (error, results, fields) => {
+        if (error) {
+            console.error("Error: createNewUser ", error);
+            res.status(500).json(error);
+        } else {
+            res.status(201).json(results);
+        }
+    }
+
+    model.insertSingle(data, callback);
+}
 ```
-For instance, you want to create a user.
