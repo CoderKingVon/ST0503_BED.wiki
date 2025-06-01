@@ -29,7 +29,15 @@ project-root/
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
 ## Template
-Here, it describes the template required to make a working express.js with mysql database. Required before making your own code.
+Here, it describes the template required to make a working express.js with MySQL database. Required before making your own code.
+### Required Packages:
+
+Run the command in the VSCode command prompt to make the express server work, together with nodemon, dotenv and mysql2.
+
+```bash
+npm i mysql2 nodemon dotenv express
+```
+
 ### .env
 
 ``bash
