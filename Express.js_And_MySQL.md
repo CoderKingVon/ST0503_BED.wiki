@@ -30,7 +30,8 @@ project-root/
 
 ## Template
 Here, it describes the template required to make a working express.js with MySQL database. Required before making your own code.
-### Required Packages:
+
+### 1. Required Packages:
 
 Run the command in the VSCode command prompt to make the express server work, together with nodemon, dotenv and mysql2.
 
@@ -38,8 +39,8 @@ Run the command in the VSCode command prompt to make the express server work, to
 npm i mysql2 nodemon dotenv express
 ```
 
-### .env
-
+### 2. .env
+Located at the root folder.
 ```bash
 DB_HOST=localhost
 DB_USER=root
@@ -47,7 +48,7 @@ DB_PASSWORD=password
 DB_DATABASE=pokemon
 ```
 
-### src/services/db.js
+### 3. src/services/db.js
 
 ```bash
 require('dotenv').config(); //read .env file and set environment variables
@@ -69,7 +70,7 @@ const pool = mysql.createPool(setting);
 module.exports = pool; //Exported to be used for Model files
 ```
 
-### src/configs/createSchema.js
+### 4. src/configs/createSchema.js
 
 ```bash
 // ##############################################################
@@ -144,5 +145,5 @@ CREATE TABLE User
 ```
 
 
-### Create
+### 1. Create
 For instance, you want to create a user.
