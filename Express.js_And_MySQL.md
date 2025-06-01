@@ -152,6 +152,25 @@ All the operatins follow this process:
 ```bash
 User use a HTTP Method -> Express Router to match path and refer it to a Controller -> Controller (Code Logic) -> Model (Query SQL for data)
 ```
+
+Example:
+```bash
+GET /users/:id -> 
+router.get("/users/:id", controller.getUserById); -> 
+
+// Controller
+module.exports.getUserById = (req, res, next) => {
+  ...
+  model.getSingle(data, callback);
+}
+
+// Model
+-> module.exports.getSingle(data, callback) => {
+  ...
+  const SQLSTATEMENT = `SELECT * FROM User WHERE id = ?;`;
+  pool.query(SQLSTATeMENT, values, callback);
+}
+```
 ### 1. Create
 The process is as follows:
 ```bash
