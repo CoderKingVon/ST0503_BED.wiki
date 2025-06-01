@@ -1,12 +1,14 @@
+
+***
 # 📘 MySQL Basic Commands
 
 A reference guide for setting up a basic databse using MySQL
 
 ---
-![alt text](Images/CRUD.png)
+![alt text](/Images/CRUD.png)
 
 ### MySQL:
-![alt text](Images/Connection_to_DB.png)
+![alt text](/Images/Connection_to_DB.png)
 - You can connect to SQL server using VScode extension or the standalone workbench
 
 
