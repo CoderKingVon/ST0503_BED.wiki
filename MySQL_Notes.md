@@ -12,7 +12,7 @@ A reference guide for setting up a basic databse using MySQL
 - You can connect to SQL server using VScode extension or the standalone workbench
 
 
-## Creating a database
+## Creating a database (schema)
 
 ```bash
 Create DATABASE your_database_name;
