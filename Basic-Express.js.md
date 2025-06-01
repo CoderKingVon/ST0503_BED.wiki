@@ -1,5 +1,6 @@
 # Fundamentals of Express.js
 ***
+Here, we will dive into how express.js works using the industry standard of MVC folder structure.
 
 # Template
 ***
@@ -30,6 +31,14 @@ project-root/
 
 ## ii. CRUD
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
+
+Inside routes folder, create a .js file:
+```bash
+GET Method -> router.get("<url_path>", controlller.Function);
+PUT Method -> router.put("<url_path>", controlller.Function);
+POST Method -> router.post("<url_path>", controlller.Function);
+DELETE Method -> router.delete("<url_path>", controlller.Function);
+```
 
 ## iii. Template
 ***
