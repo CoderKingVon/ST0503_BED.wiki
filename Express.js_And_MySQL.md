@@ -102,3 +102,17 @@ module.exports.createNewUser = (req, res, next) => {
     model.insertSingle(data, callback);
 }
 ```
+
+* 3. src/model/userModel.js
+
+```bash
+module.exports.insertSingle = (data, callback) => {
+
+    const SQLSTATEMENT = `INSERT INTO User (username, email, password)
+    VALUES (?,?,?);`
+
+    const VALUES = [data.username, data.email, data.password];
+
+    pool.query(SQLSTATEMENT, VALUES, callback);
+}
+```
