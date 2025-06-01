@@ -2,7 +2,7 @@
 ***
 
 
-## Folder Structure
+## i. Folder Structure
 Mainly focus on the `src/` subfolders and index.js at root.
 
 ```bash
@@ -27,7 +27,7 @@ project-root/
 └── readme.md
 ```
 
-## CRUD
+## ii. CRUD
 ![CRUD Digram](https://github.com/CoderKingVon/ST0503_BED/blob/main/Images/CRUD.png)
 
 ## Template
