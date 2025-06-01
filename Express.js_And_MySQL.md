@@ -49,6 +49,8 @@ module.exports.getUserById = (req, res, next) => {
 For instance, you want to create a new user. Example Code:
 
 * 1. src/routes/userRoutes.js
+
+```bash
 const express = require(`express`);
 const router = express.Router();
 
@@ -57,6 +59,7 @@ const userController = require('../controllers/userController.js');
 router.post("/", userController.createNewUser);
 
 module.exports = router;
+```
 
 * 2. src/controllers/userController.js
 
