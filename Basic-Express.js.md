@@ -1,6 +1,4 @@
 # Fundamentals of Express.js
-
-# Express.js Notes
 ***
 
 
