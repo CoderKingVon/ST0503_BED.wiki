@@ -1,7 +1,8 @@
 # Fundamentals of Express.js
 ***
 
-
+# Template
+***
 ## i. Folder Structure
 Mainly focus on the `src/` subfolders and index.js at root.
 
