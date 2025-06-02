@@ -7,4 +7,4 @@ Navigate to the respective sections:
 2. Express.js & MySQL
    * (I) [Part I]((ii)-Express.js_And_MySQL-(I))
    * (II) [Part II]((iii)-Express.js_And_MySQL-(II))
-4. MySQL Notes: [[(ii) Express.js_And_MySQL]]
+4. MySQL Notes: [(iv) MySQL_Notes]((iv)-MySQL_Notes)
