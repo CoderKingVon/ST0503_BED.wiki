@@ -217,7 +217,7 @@ SELECT * FROM <table_name> ORDER BY <col> <RAND() | ASC | DESC>, <col> <RAND() |
 SELECT * FROM <table_name> ORDER BY <col1> * <col2> DESC;
 ```
 
-## AND/OR/NOT
+## Basic Logical Operators
 ### 1. AND:
 ```bash
 SELECT column1, column2, ...
@@ -238,6 +238,91 @@ SELECT column1, column2, ...
 FROM table_name
 WHERE NOT condition; 
 ```
+
+### 4. IN
+
+The `IN` operator allows you to specify multiple values in a WHERE clause.
+
+The `IN` operator is a shorthand for multiple OR conditions.
+
+Syntax:
+```bash
+SELECT column_name(s)
+FROM table_name
+WHERE column_name IN (value1, value2, ...);
+```
+
+Example:
+Selecting Customers from country in `Gemernay`, `France` or `UK`.
+```bash
+SELECT * FROM Customers
+WHERE Country IN ('Germany', 'France', 'UK');
+```
+
+OR:
+
+```bash
+SELECT column_name(s)
+FROM table_name
+WHERE column_name IN (SELECT STATEMENT); 
+```
+
+Exmaple:
+Selecting Customers from the country specified in the Suppliers Table.
+```bash
+SELECT * FROM Customers
+WHERE Country IN (SELECT Country FROM Suppliers);
+```
+
+### 5. ALL
+The `ALL` operator:
+
+* returns a boolean value as a result
+* returns TRUE if `ALL` of the subquery values meet the condition
+* is used with SELECT, WHERE and HAVING statements
+
+`ALL` means that the condition will be true only if the operation is true for all values in the range.
+
+Syntax:
+```bash
+SELECT column_name(s)
+FROM table_name
+WHERE column_name operator ALL
+  (SELECT column_name
+  FROM table_name
+  WHERE condition); 
+```
+Example:
+Selecting all products with the price greater from `product` table than all of the `product_two` table that is greater than 500
+```bash
+SELECT * FROM Products
+WHERE Price > ALL (SELECT Price FROM Products_Two WHERE Price > 500);
+```
+
+### 6. ANY
+The `ANY` operator:
+
+* returns a boolean value as a result
+* returns TRUE if ANY of the subquery values meet the condition
+
+`ANY` means that the condition will be true if the operation is true for any of the values in the range.
+
+Syntax:
+```bash
+SELECT column_name(s)
+FROM table_name
+WHERE column_name operator ANY
+  (SELECT column_name
+  FROM table_name
+  WHERE condition); 
+```
+
+Example:
+```bash
+SELECT * FROM Products
+WHERE Price > ANY (SELECT Price FROM Products WHERE Price > 50);
+```
+
 
 ## Basic Aggregation/Arithmetic
 
@@ -350,6 +435,8 @@ WHERE username LIKE "%<?>%";
 ## HAVING 
 The `HAVING` clause was added to SQL because the `WHERE` keyword cannot be used with aggregate functions.
 
+* Usually used with aggregrate functions such as `SUM()`, `COUNT()`, `AVG()`, `MAX()`, `MIN()`
+
 Syntax:
 
 ```bash
@@ -358,6 +445,18 @@ FROM <table_name>
 WHERE <condition>
 GROUP BY <column_name(s)>
 HAVING <condition>
+```
+
+Example:
+
+* Get users with more than 3 trees:
+
+```bash
+SELECT User.id, User.name, COUNT(Tree.id) AS numberOfTrees FROM User
+INNER JOIN Tree
+ON Tree.user_id = user.id
+GROUP BY User.id, User.name
+HAVING numberOfTrees > 3;
 ```
 
 ## EXISTS
@@ -402,3 +501,30 @@ SELECT SUM(Customer_id), Country
 FROM Shop
 GROUP BY Country;
 ```
+
+## CASE
+Useful for multiple conditions, like using `IF ELSE ...`.
+
+Synatx:
+```bash
+SELECT <cols> FROM <Table_name>
+CASE
+    WHEN <condition1> THEN <result1>
+    WHEN <condition2> THEN <result2>
+    WHEN <conditionN> THEN <resultN>
+    ELSE <result>
+END AS <output_col_name>; 
+```
+
+Example:
+
+```bash
+SELECT OrderID, Quantity,
+CASE
+    WHEN Quantity > 30 THEN 'The quantity is greater than 30'
+    WHEN Quantity = 30 THEN 'The quantity is 30'
+    ELSE 'The quantity is under 30'
+END AS QuantityText
+FROM OrderDetails; 
+```
+
