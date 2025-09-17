@@ -2,7 +2,7 @@
 ***
 
 ## i. API
-Now, the Application Programming Interface (API) will be interfacting with the backend's controller, middleware. The routes will be appended by `/api` instead of the usual `/`.
+Now, the Application Programming Interface (API) will be interacting with the backend's controller, middleware. The routes will be appended by `/api` instead of the usual `/`.
 
 In the app.js file, all of the routes in the mainRoutes.js will be appended by `/api` like shown below (example of an app.js):
 
@@ -44,5 +44,6 @@ app.use("/", express.static('public'));
 module.exports = app;
 ```
 
+Now to use the backend's stufff, you have to use `/api/player` for example. You have to append `/api`.
 
-## 
+## ii. FrontEnd
