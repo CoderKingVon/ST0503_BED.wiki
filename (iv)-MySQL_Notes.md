@@ -293,11 +293,7 @@ WHERE column_name operator ALL
   WHERE condition); 
 ```
 Example:
-<<<<<<< HEAD
-Selecting all products with the price greater from `Products` table than all of the `Products_two` table that is greater than 500
-=======
 Selecting all products with the price greater from `product` table than all of the `product_two` table that is greater than 500
->>>>>>> 6f50be89971fac9993736ae0ae2308ea37da9bdc
 ```bash
 SELECT * FROM Products
 WHERE Price > ALL (SELECT Price FROM Products_Two WHERE Price > 500);
